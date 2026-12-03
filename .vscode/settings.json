@@ -1,0 +1,10 @@
+{
+    "python.terminal.useEnvFile": true,
+    "python.testing.pytestArgs": [
+        "tests", 
+        "-m",
+        "not llm_eval"
+    ],
+    "python.testing.unittestEnabled": false,
+    "python.testing.pytestEnabled": true
+}

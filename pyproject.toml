@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "llm_eval: live LLM-as-a-judge evaluation tests that consume API quota",
+]
